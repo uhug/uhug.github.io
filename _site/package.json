@@ -14,6 +14,6 @@
   },
   "homepage": "https://github.com/uhug/acmicpc-wiki#readme",
   "dependencies": {
-    "rimraf": "^3.0.2"
+    "rimraf": "^6.1.3"
   }
 }
